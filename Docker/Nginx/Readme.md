@@ -10,12 +10,12 @@
 
 # Этапы
 
-- [Проверить Docker](/Docker/Nginx1.md)
+- [Проверить Docker](/Docker/Nginx/Nginx1.md)
 
-- [Подготовка Docker (чтобы начать работать с "чистого листа")](/Docker/Nginx2.md)
+- [Подготовка Docker (чтобы начать работать с "чистого листа")](/Docker/Nginx/Nginx2.md)
 
-- [Получение готового образа Nginx](/Docker/Nginx3.md)
+- [Получение готового образа Nginx](/Docker/Nginx/Nginx3.md)
 
-- [Проверить работу контейнера](/Docker/Nginx4.md)
+- [Проверить работу контейнера](/Docker/Nginx/Nginx4.md)
 
-- [Управление контейнером + запуски: htop, cmatrix, hollywood](/Docker/Nginx5.md)
+- [Управление контейнером + запуски: htop, cmatrix, hollywood](/Docker/Nginx/Nginx5.md)
