@@ -36,7 +36,7 @@ docker container prune $(docker ps -q)
 docker ps -a
 ```
 
-![1](/Docker/img/2026-11-11_15-14-59.png)
+![1](/Docker/img/2026-11-30_00-15-28.png)
 
 - Опционально можно удалить ненужные образы. Показать текущие образы:
 
@@ -44,6 +44,7 @@ docker ps -a
 docker images
 ```
 
+![1](/Docker/img/2026-11-30_00-17-29.png)
 Удалить все ненужные образы
 
 ```shell

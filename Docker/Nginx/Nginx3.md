@@ -13,7 +13,7 @@
 ```shell
 docker search nginx
 ```
-![1](/Docker/img/2026-11-11_15-53-11.png)
+![1](/Docker/img/2026-11-30_00-20-05.png)
 
 ### Так же готовый образ можно искать в Docker Desktop
 
@@ -30,13 +30,15 @@ docker run объединяет команды docker pull, docker create и doc
 ```shell
 docker ps -a
 ```
-![1](/Docker/img/2026-11-11_23-20-36.png)
+![1](/Docker/img/2026-11-30_00-20-21.png)
 
 ### Показать загруженный на ваш компьютер образ
 
 ```shell
 docker images
 ```
+
+![1](/Docker/img/2026-11-30_00-17-29.png)
 
 ## Показать работающий Nginx
 
@@ -45,22 +47,24 @@ docker images
 ```shell
 curl http://localhost/
 ```
-![1](/Docker/img/2026-11-11_23-26-03.png)
+![1](/Docker/img/2026-11-30_00-24-16.png)
 
 ### Способ 2 - открыть http://localhost/ адрес в браузере
-![1](/Docker/img/2026-11-11_23-22-37.png)
+![1](/Docker/img/2026-11-30_00-21-03.png)
 
 ### Опционально, если нужно только получить готовый образ, без создания и запуска контейнера, то
 
 ```shell
 docker pull nginx
 ```
+![1](/Docker/img/2026-11-30_00-22-29.png)
 
 ### Получить информацию по загруженному образу:
 
 ```shell
 docker inspect nginx
 ```
+![1](/Docker/img/2026-11-30_00-22-58.png)
 
 ### При необходимости остановить контейнер с таким именем:
 
@@ -93,7 +97,6 @@ docker stop my-nginx
 ```shell
 docker rm my-nginx
 ```
-![1](/Docker/img/2026-11-11_23-59-58.png)
 
 ### Если нужно создать ещё один контейнер из этого образа, то:
 
@@ -118,4 +121,4 @@ docker images
 ```shell
 docker rmi id_образа
 ```
-![1](/Docker/img/2026-11-12_00-08-53.png)
+![1](/Docker/img/2026-11-30_00-28-25.png)
