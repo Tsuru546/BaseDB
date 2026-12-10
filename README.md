@@ -2,16 +2,20 @@
 
 # Navigation
 
+
+# Note
+
 - [Mermaid](/Mermaid.md)
 - [Markdown](/Markdown.md)
 - [Bash.CLI](/Bash.CLI.md)
-- [Scripts](/Scripts.md)
 - [Git](/Git.md)
-- [Статический сайт на GitHub Pages](https://github.com/Tsuru546/Horror-mod-s-Minecraft)
-- [Docker](/Docker.md)
-- [Лабораторные работы по Docker](/Docker/)
+
 
 ## Tasks
+
+- [Scripts](/Scripts.md)
+
+- [Docker](/Docker.md)
 
 - [Task Docker](/Docker/Readme.md)
 
@@ -19,6 +23,8 @@
 
 - [repository](https://github.com/rurewa/imfua.git)
 
-# team project
+# team project and my project 
+
+- [Статический сайт на GitHub Pages](https://github.com/Tsuru546/Horror-mod-s-Minecraft)
 
 - [Итальянские диваны mibombo](https://github.com/demoh544/group_project_mibimbo)
