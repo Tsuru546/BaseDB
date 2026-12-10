@@ -1,6 +1,7 @@
-# Конспекты "Основы проектирования баз данных"
+## Конспекты "Основы проектирования баз данных"
 
-Навигация
+# Navigation
+
 - [Mermaid](/Mermaid.md)
 - [Markdown](/Markdown.md)
 - [Bash.CLI](/Bash.CLI.md)
@@ -10,10 +11,14 @@
 - [Docker](/Docker.md)
 - [Лабораторные работы по Docker](/Docker/)
 
-# Репозиторий преподавателя
+## Tasks
 
-- [репозиторий](https://github.com/rurewa/imfua.git)
+- [Task Docker]()
 
-# Командный проект
+# Teacher's repository
+
+- [repository](https://github.com/rurewa/imfua.git)
+
+# team project
 
 - [Итальянские диваны mibombo](https://github.com/demoh544/group_project_mibimbo)
