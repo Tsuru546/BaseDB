@@ -6,7 +6,7 @@
 ```shell
 docker run -d -v ollama_data:/root/.ollama -p 11434:11434 --name ollama ollama/ollama
 ```
-![1](image.png)
+![1](/Docker/img/2026-12-16_10-56-40.png)
 
 ```shell
 docker exec -it ollama ollama run phi4
