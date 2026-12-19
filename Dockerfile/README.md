@@ -7,7 +7,7 @@
 ---
 
 - [Привет, Docker! 🐳](/Dockerfile/hello-world.md)
-- [Статический сайт на веб-сервере Nginx](/content/Docker/Dockerfile/my-site.md)
+- [Статический сайт на веб-сервере Nginx](/Dockerfile/My-site.md)
 - [Простое приложение на Python](/Dockerfile/Python.md)
 - [Flask+Python (мини-проект)](/content/Docker/Dockerfile/Flask+Python_Mini.md)
 - [Приложение на C# (.NET) с публикацией](/content/Docker/Dockerfile/dotNet.md)
