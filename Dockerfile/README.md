@@ -20,7 +20,7 @@
 - [Приложение на PHP](/content/Docker/Dockerfile/php.md)
 - [Node.JS](/content/Docker/Dockerfile/Node_js.md)
 - [Приложение на TypeScript](/content/Docker/Dockerfile/TypeScript.md)
-- [Pascal](/content/Docker/Dockerfile/Pascal.md)
+- [Pascal](/Dockerfile/Pascal.md)
 - [Java](/Dockerfile/java.md)
 - [Qt5/C++](/content/Docker/Dockerfile/cppQt5.md)
 - [Qt6/C++](/content/Docker/Dockerfile/cppQt6.md)
