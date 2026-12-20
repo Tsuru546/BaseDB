@@ -1,13 +1,13 @@
 Навигация самостоятельная работа:
 
-- [script1.sh](/script1.sh)
-- [script2.sh](/script2.sh)
-- [script3.sh](/script3.sh)
-- [script4.sh](/script4.sh)
-- [script5.sh](/script5.sh)
-- [script6.sh](/script6.sh)
-- [script7.sh](/script7.sh)
-- [script8.sh](/script8.sh)
+- [script1.sh](/Scripts/script1.sh)
+- [script2.sh](/Scripts/script2.sh)
+- [script3.sh](/Scripts/script3.sh)
+- [script4.sh](/Scripts/script4.sh)
+- [script5.sh](/Scripts/script5.sh)
+- [script6.sh](/Scripts/script6.sh)
+- [script7.sh](/Scripts/script7.sh)
+- [script8.sh](/Scripts/script8.sh)
 
 | Файл | Описание |
 |------|----------|
