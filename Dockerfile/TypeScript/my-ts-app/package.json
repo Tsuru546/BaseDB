@@ -1,5 +1,5 @@
 {
-  "name": "my-ts-app",
+   "name": "my-ts-app",
   "version": "1.0.0",
   "main": "dist/index.js",
   "scripts": {
