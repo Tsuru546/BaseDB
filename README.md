@@ -13,7 +13,7 @@
 
 ## Tasks
 
-- [Scripts](/Scripts.md)
+- [Scripts](/Scripts)
 
 - [Docker](/Docker.md)
 
