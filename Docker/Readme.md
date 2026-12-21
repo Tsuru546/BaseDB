@@ -2,7 +2,7 @@
 
 - [Adminer](/Docker/Adminer/Readme.md)
 - [Apache](/Docker/Apache/README.md)
-- [Apache+StaticSite](/Docker/StaticSite+Apache/Readme.md)
+- [Apache+StaticSite](/Docker/StaticSite+Apache/README.md)
 - [AltInDocker](/Docker/AltInDocker/Readme.md)
 - [HTTPserverFiles](/Docker/HTTPserverFiles/Readme.md)
 - [Jira](/Docker/Jira/README.md)
