@@ -10,7 +10,9 @@
  
 Для выполнения задания создайте в репозитории отдельную папку `Docker`, в ней папку `img` и папку `WelcomeToDocker` и в ней файл `README.md`.
  
-Выполните все этапы работы с проектом по примеру с [Nginx](/content/Docker/ImageLibrary/Nginx.md)
+Выполните все этапы работы с проектом по примеру с [Nginx](/Docker/Nginx/Readme.md)
+
+#### Welcome to Docker with screenshots -  [Welcome to Docker](/Docker/Docker.k)
  
 > Перед созданием проекта убедитесь, что порт `8088` не занят другим приложением!
  
