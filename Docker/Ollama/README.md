@@ -32,7 +32,7 @@ docker run -d -p 3000:8081 -v ollama:/root/.ollama -v open-webui:/app/backend/da
 [Открыть чат в браузере](http://localhost:3000)
 или
 [Открыть чат в браузере](http://0.0.0.0:3000)
-![3](image-2.png)
+![3](/Docker/img/image-2.png)
 
 или через другой порт:
 ```shell
