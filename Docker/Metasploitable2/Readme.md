@@ -1,6 +1,6 @@
 ## Metasploitable2 docker
 
-Выполните все этапы работы с проектом по примеру с [Nginx](/content/Docker/ImageLibrary/Nginx.md)
+Выполните все этапы работы с проектом по примеру с [Nginx](/Docker/Nginx/Readme.md)
 
 > Никогда в разработке не используйте русские имена файлов и каталогов!
 
